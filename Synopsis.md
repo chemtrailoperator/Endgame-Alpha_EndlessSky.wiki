@@ -50,6 +50,7 @@ Buildup:
     On Earth, you are confirmed as a commander and receive access to patrol jobs, the ability to purchase Gunships, Dropships, and Frigates,and the right to wear the Navy Uniform, which can be bought at large Navy or population centers.
 
 Main Campaign:
+
 16. Any human planet, 97 days after commissioning into the Navy
     You are ordered to report to Geminus for special service.
 
