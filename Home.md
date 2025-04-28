@@ -13,3 +13,5 @@ Completed the Free Worlds Main Plot
 Recommendations:
 Be experienced with ship combat and have plenty of money available.
 
+First mission:
+To test if the plugin is working, simply visit any Free Worlds planet and eventually you will receive a conversation popup about Raven in a TMBR hoodie. Complete spoilers may be found on the Synopsis page.
