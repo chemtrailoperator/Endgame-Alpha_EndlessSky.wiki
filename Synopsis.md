@@ -12,6 +12,7 @@ Prologue Missions:
     Upon landing on Geminus, you receive a message from Raven saying she'll be in touch, with a payment.
 
 Buildup:
+
 5. Any Human planet, 30 days after last Raven contact
     A group of terrorists bombs a remembrance day celebration on Earth.
 
