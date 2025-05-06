@@ -41,7 +41,7 @@ Buildup:
     On Geminus, you are requested to carry Raven to the Oathkeepers to plan a response to the Alpha presence.
 
 12. Farpoint
-    As you plan with Admiral Danforth and Raven, an Alpha fleet occupies Greenrock, and you are dispatched to destroy the fleet as the Navy cannot receive authorization to enter the pirate system in time.
+    As you plan with Admiral Danforth and Raven, an Alpha fleet occupies Greenrock, and you are dispatched to destroy the fleet as the Navy cannot receive authorization to enter the pirate system through the Free Worlds in time.
 
 13. Greenrock
     After destroying the Alpha fleet, you are ordered to report to the reactivated naval base on New Iceland.
