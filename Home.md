@@ -1,4 +1,4 @@
-Welcome to the Endgame_Alpha_Endless_Sky wiki!
+Welcome to the Endgame-Alpha_EndlessSky wiki!
 
 About the Plugin:
 This plugin is a content plugin for Endless Sky. It allows the player to take part in an Alpha conflict as a Navy officer. As a navy officer, you gain access to exclusive ships, and jobs.
