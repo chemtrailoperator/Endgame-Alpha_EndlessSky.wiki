@@ -6,7 +6,7 @@ This plugin is a content plugin for Endless Sky. It allows the player to take pa
 Game Requirements:
 Endless Sky version 0.10.10 through v0.10.14, unknown compatibility with v0.10.15
 
-Game story progression requirements:
+Story line requirements to begin:
 Completed the Free Worlds Main Plot
      This can be checked in your game save with the line "event: free worlds main plot completed"
 
