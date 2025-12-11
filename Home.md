@@ -1,5 +1,32 @@
-**A combined wiki for all my plugins is now available!**
+## This Wiki is still under construction. Many of the files shown below may be empty or incomplete
+### Many of the plugins listed are also under construction. Their status will change differently.
 
-[Endgame Alpha General](https://github.com/chemtrailoperator/chemtrailoperator-wiki/blob/main/wiki/Endgame-Alpha-General.md)
+Welcome to ChemtrailOperator's Endless Sky Wiki!
+This wiki includes descriptions and synopses for all of the plugins written by ChemtrailOperator or Living_Adblocker.
 
-[Wiki Homepage](https://github.com/chemtrailoperator/chemtrailoperator-wiki/blob/main/wiki/Home.md)
+## Story and Content Expansion Plugins
+### Endgame Alpha
+* [General](Endgame-Alpha-General.md)
+* [Main Synopsis](Endgame-Alpha-Synopsis-Main.md)
+* [Side Plot Synopses](Endgame-Alpha-Synopsis-Side.md)
+
+### Wormholes
+* [General](Wormholes-General.md)
+* [Synopsis](Wormholes-Synopsis.md)
+
+### Hyperhue Studios
+* [General](Hyperhue-Studios-General.md)
+* [Synopsis](Hyperhue-Studios-Synopsis.md)
+
+## Mechanics Expansions
+### More Formations
+* [General](More-Formations-General.md)
+* [Formations List](More-Formations-List.md)
+
+### Asteroid Expansion Pack
+* [General](Asteroid-Expansion-General.md)
+
+### Other files in this Wiki
+* [How to Contribute](Production-and-Contribution.md)
+* [Error Reporting](Error-Reporting.md)
+* [Installing Plugins](Installation.md)
